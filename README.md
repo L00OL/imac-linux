@@ -408,11 +408,5 @@ that are deliberately not ported.
   bypasses the EQ while every tool reports success. This is also why the
   Apple-derived tuning in the repo is parked.
 
-**Removed, with measurements:**
-
-- **Plymouth.** Deleted. It never once rendered on this panel, and a boot
-  through `initrd-stackC-ply` stalled before the network came up. Measured as
-  harmful; the backup is retained.
-
 `docs/audio.md` records what is broken as carefully as what works, including the
 approaches that were tried and did not work.
